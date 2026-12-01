@@ -17,8 +17,8 @@
 // ---------------------------------------------------------------------------
 // 1. Wi-Fi credentials (Wokwi's virtual open access point needs no password)
 // ---------------------------------------------------------------------------
-const char *WIFI_SSID     = "Wania";
-const char *WIFI_PASSWORD = "helloworld";  // Wokwi's virtual AP is open, but we still define a password for realism
+const char *WIFI_SSID     = "Wokwi-GUEST";  // Wokwi's virtual AP is open, but we still define an SSID for realism
+const char *WIFI_PASSWORD = "";  // Wokwi's virtual AP is open, but we still define a password for realism
 
 // ---------------------------------------------------------------------------
 // 2. Static network configuration
